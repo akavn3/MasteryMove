@@ -12,9 +12,11 @@ MasteryMove is a high-performance, real-time biomechanics training platform powe
   <a href="https://www.youtube.com/watch?v=Qyx6KGWDEwY">
     <img src="https://img.youtube.com/vi/Qyx6KGWDEwY/maxresdefault.jpg" alt="MasteryMove Demo Video" width="800" />
   </a>
+  <br/>
+  <a href="https://www.youtube.com/watch?v=Qyx6KGWDEwY">
+    <img src="https://img.shields.io/badge/Watch%20on-YouTube-FF0000?logo=youtube&logoColor=white&style=for-the-badge" alt="Watch on YouTube" />
+  </a>
 </div>
-
-▶️ **[Watch the full MasteryMove walkthrough on YouTube](https://www.youtube.com/watch?v=Qyx6KGWDEwY)**
 
 ---
 
