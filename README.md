@@ -6,6 +6,12 @@ MasteryMove is a high-performance, real-time biomechanics training platform powe
   <img src="./assets/screenshot-dashboard.png" alt="MasteryMove Dashboard Live Tracking" width="800" />
 </div>
 
+### 🎥 Watch the Demo
+
+[![MasteryMove Demo](https://img.youtube.com/vi/Qyx6KGWDEwY/maxresdefault.jpg)](https://www.youtube.com/watch?v=Qyx6KGWDEwY)
+
+▶️ **[Watch the full MasteryMove walkthrough on YouTube](https://www.youtube.com/watch?v=Qyx6KGWDEwY)**
+
 ---
 
 ## ✨ Key Capabilities
